@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FocusFlow - Productivity Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="app-header">
+        <div class="header-logo">
+            <h1>FocusFlow</h1>
+        </div>
+        <div class="header-controls">
+            <div id="live-clock" class="live-clock">Loading clock...</div>
+            <button id="theme-toggle" class="btn-theme" aria-label="Toggle dark/light mode">
+                <span class="mode-icon">🌙</span>
+            </button>
+        </div>
+    </header>
+
+    <main class="dashboard-grid">
+        
+        <section class="card task-manager">
+            <h2>Task Manager</h2>
+            <div class="task-input-container">
+                <input type="text" id="task-input" placeholder="Add a new task..." maxlength="100">
+                <button id="add-task-btn" class="btn-primary">Add</button>
+            </div>
+            <ul id="task-list" class="task-list">
+                </ul>
+        </section>
+
+        <section class="card pomodoro-timer">
+            <h2>Pomodoro Timer</h2>
+            <div class="timer-status" id="timer-status">Focus Session</div>
+            <div class="timer-display" id="timer-display">25:00</div>
+            <div class="timer-controls">
+                <button id="timer-start" class="btn-primary">Start</button>
+                <button id="timer-pause" class="btn-secondary" disabled>Pause</button>
+                <button id="timer-reset" class="btn-danger">Reset</button>
+            </div>
+        </section>
+
+        <section class="card notes-stats">
+            <div class="stats-widget">
+                <h3>Daily Stats</h3>
+                <p>Tasks Completed Today: <span id="completed-count" class="stat-highlight">0</span></p>
+            </div>
+            <hr class="divider">
+            <div class="notes-widget">
+                <h3>Daily Journal & Reflection</h3>
+                <textarea id="journal-input" placeholder="Write down your thoughts, ideas, or reflections here... Auto-saves instantly."></textarea>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
